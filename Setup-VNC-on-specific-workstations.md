@@ -4,6 +4,12 @@
 
 This page contains detailed instructions on setting up VNC services on relevant FNNDSC Linux workstations.
 
+## Reference
+
+For the most part, the instructions below were lifted from [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-18-04)
+
+Please consult that page for more detail. This document covers some distillations and little by way of explanation.
+
 ## Initial steps
 
 Perform an update and upgrade
@@ -20,4 +26,61 @@ Use tigervnc
 
 ```
 sudo apt install tigervnc-*
+```
+
+## Run a server as the final user, create a password
+
+Follow 'Step 2 -- Configuring the VNC server' [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-18-04).
+
+Use the following for `xstartup`:
+
+```
+#!/bin/sh
+
+# Uncomment the following two lines for normal desktop:
+unset SESSION_MANAGER
+unset DBUS_SESSION_BUS_ADDRESS
+
+#mate-session &
+#gnome-session &
+xfce4-session &
+#startlxde 
+
+[ -x /etc/vnc/xstartup ] && exec /etc/vnc/xstartup
+[ -r $HOME/.Xresources ] && xrdb $HOME/.Xresources
+xsetroot -solid grey
+#vncconfig -iconic &
+#x-terminal-emulator -geometry 80x24+10+10 -ls -title "$VNCDESKTOP Desktop" &
+#x-window-manager &
+```
+
+
+## Setup a VNC service
+
+Edit the following file
+
+```
+sudo vim /etc/systemd/system/vncserver@.service
+```
+
+with, for example (note importantly that this is for a *local* user, not the network user):
+
+```
+[Unit]
+Description=Start TightVNC server at startup
+After=syslog.target network.target
+
+[Service]
+Type=forking
+User=rudolph
+Group=fnndsc
+WorkingDirectory=/home/rudolph
+
+PIDFile=/neuro/users/rudolph/.vnc/%H:%i.pid
+ExecStartPre=-/usr/bin/vncserver -kill :%i > /dev/null 2>&1
+ExecStart=/usr/bin/vncserver -depth 24 -geometry 1920x1080 :%i
+ExecStop=/usr/bin/vncserver -kill :%i
+
+[Install]
+WantedBy=multi-user.target
 ```
