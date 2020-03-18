@@ -52,7 +52,7 @@ You can choose which vncserver to use with `update-alternatives`
 sudo update-alternatives --config vncserver
 ```
 
-Anecdotally, `tigervnc` seems to offer the best results with `mate` desktop. 
+Anecdotally, `tigervnc` seems to offer the best results with `mate` desktop. It is highly recommended to use `tigervnc`.
 
 ## Create a local user 
 
@@ -129,32 +129,61 @@ vncserver :1 -geometry 1920x1080 -depth 24 -localhost no
 
 and connect to the service from remote client (client connection is beyond the scope of this document).
 
-## Setup a VNC service
+## Setup a VNC service to start at boot
 
-Edit the following file
+### Create a service file
+
+A helped script has been created, `vnc_serviceCreate.sh` that when run with appropriate flags will create a template script. 
+
+Note, that on some machines the core group, `1102`, is called `grantlab` on others, `fnndsc`. Be sure to determine the correct group name for the machine you are on. Do a 
+
+```
+id --name -g $LUN
+```
+
+For a local user, $LUN, do
+
+```
+vnc_serviceCreate.sh -H /home/$LUN -U $LUN -g $(id --name $LUN)
+```
+
+Copy the result text file into your clipboard. Usually this means just selecting it in the terminal. Now
 
 ```
 sudo vim /etc/systemd/system/vncserver@.service
 ```
 
-with, for example (note importantly that this is for a *local* user, not the network user):
+and paste the clipboard contents.
+
+### Enable the service
+
+Next, make the system aware of the new unit file.
 
 ```
-[Unit]
-Description=Start TightVNC server at startup
-After=syslog.target network.target
-
-[Service]
-Type=forking
-User=rudolph
-Group=fnndsc
-WorkingDirectory=/home/rudolph
-
-PIDFile=/home/rudolph/.vnc/%H:%i.pid
-ExecStartPre=-/usr/bin/vncserver -kill :%i > /dev/null 2>&1
-ExecStart=/usr/bin/vncserver -depth 24 -geometry 1920x1080 :%i
-ExecStop=/usr/bin/vncserver -kill :%i
-
-[Install]
-WantedBy=multi-user.target
+sudo systemctl daemon-reload
 ```
+
+Enable the unit file.
+
+```
+sudo systemctl enable vncserver@1.service
+```
+
+The `1` following the @ sign signifies which display number the service should appear over, in this case the default `:1` 
+
+### Start the service
+
+Then start it as you would start any other systemd service.
+
+```
+sudo systemctl start vncserver@1
+```
+
+You can verify that it started with this command:
+
+```
+sudo systemctl status vncserver@1
+```
+
+
+_-30-_
