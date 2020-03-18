@@ -89,6 +89,12 @@ vncserver :1
 # use 'n' for view-only passwd
 ```
 
+Kill server, if necessary
+
+```
+vncserver -kill :1
+```
+
 Use the following for `${LUN}/.vnc/xstartup`:
 
 ```
@@ -107,6 +113,11 @@ vncconfig -iconic &
 x-terminal-emulator -geometry 80x24+10+10 -ls -title "$VNCDESKTOP Desktop" &
 ```
 
+Set script as executable
+
+```
+chmod 755 ${LUN}/.vnc/xstartup
+``` 
 
 ## Setup a VNC service
 
