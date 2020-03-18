@@ -59,17 +59,23 @@ Anecdotally, `tigervnc` seems to offer the best results with `mate` desktop.
 If necessary, create a local user to shadow the network user. Use `sudo adduser` and remember to edit `vipw` post creation to synchronize the local and network user UIDs. Then, make sure to `chown` the created home directory
 
 ```
+# set the localUserName
+LUN=<someName> # LUN=rudolph 
+
+# set the networkUserName
+NUM=<someName> # NUM=rudolphpienaar
+
 # get the network user UID
-NID=$(id -u <networkUser>)
+NID=$(id -u $NUM)
 
 # now create a local user in the FNNDSC GID
-sudo adduser --gid 1102 <localUser>
+sudo adduser --gid 1102 $LUN
 
 # edit the passwd file and update the local user UID 
-sudo usermod -u $NID <localUser> 
+sudo sed -e "s/^\($LUN:[^:]\):[0-9]*/\1:$NID/" /etc/passwd
 
 #  finally, set the home dir ownership
-sudo chown -R <localUser>:1102 /home/<localUser>
+sudo chown -R $LUN:1102 /home/$LUN
 ```
 
 ## Run a server as the final user, create a password
