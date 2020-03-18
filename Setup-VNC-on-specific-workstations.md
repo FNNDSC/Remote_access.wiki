@@ -91,17 +91,13 @@ Use the following for `xstartup`:
 unset SESSION_MANAGER
 unset DBUS_SESSION_BUS_ADDRESS
 
-#mate-session &
-#gnome-session &
-xfce4-session &
-#startlxde 
+mate-session &
 
 [ -x /etc/vnc/xstartup ] && exec /etc/vnc/xstartup
 [ -r $HOME/.Xresources ] && xrdb $HOME/.Xresources
 xsetroot -solid grey
-#vncconfig -iconic &
-#x-terminal-emulator -geometry 80x24+10+10 -ls -title "$VNCDESKTOP Desktop" &
-#x-window-manager &
+vncconfig -iconic &
+x-terminal-emulator -geometry 80x24+10+10 -ls -title "$VNCDESKTOP Desktop" &
 ```
 
 
