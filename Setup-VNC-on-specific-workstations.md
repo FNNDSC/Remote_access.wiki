@@ -52,6 +52,8 @@ You can choose which vncserver to use with `update-alternatives`
 sudo update-alternatives --config vncserver
 ```
 
+Anecdotally, `tigervnc` seems to offer the best results with `mate` desktop. 
+
 ## Create a local user 
 
 If necessary, create a local user to shadow the network user.
