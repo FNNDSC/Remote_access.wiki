@@ -80,9 +80,16 @@ sudo chown -R $LUN:1102 /home/$LUN
 
 ## Run a server as the final user, create a password
 
-Follow 'Step 2 -- Configuring the VNC server' [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-18-04).
+Having created the local user, do
 
-Use the following for `xstartup`:
+```
+sudo su - $LUN
+vncserver :1
+# set password to 'fnndsc1234'
+# use 'n' for view-only passwd
+```
+
+Use the following for `${LUN}/.vnc/xstartup`:
 
 ```
 #!/bin/sh
