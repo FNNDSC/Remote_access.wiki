@@ -52,6 +52,10 @@ You can choose which vncserver to use with `update-alternatives`
 sudo update-alternatives --config vncserver
 ```
 
+## Create a local user 
+
+If necessary, create a local user to shadow the network user.
+
 ## Run a server as the final user, create a password
 
 Follow 'Step 2 -- Configuring the VNC server' [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-18-04).
