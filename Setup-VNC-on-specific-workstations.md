@@ -116,7 +116,7 @@ x-terminal-emulator -geometry 80x24+10+10 -ls -title "$VNCDESKTOP Desktop" &
 Set script as executable
 
 ```
-chmod 755 ${LUN}/.vnc/xstartup
+chmod 755 ~/.vnc/xstartup
 ``` 
 
 ## Setup a VNC service
