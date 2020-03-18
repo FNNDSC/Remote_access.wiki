@@ -76,7 +76,7 @@ User=rudolph
 Group=fnndsc
 WorkingDirectory=/home/rudolph
 
-PIDFile=/neuro/users/rudolph/.vnc/%H:%i.pid
+PIDFile=/home/rudolph/.vnc/%H:%i.pid
 ExecStartPre=-/usr/bin/vncserver -kill :%i > /dev/null 2>&1
 ExecStart=/usr/bin/vncserver -depth 24 -geometry 1920x1080 :%i
 ExecStop=/usr/bin/vncserver -kill :%i
