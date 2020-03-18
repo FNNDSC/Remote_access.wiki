@@ -60,13 +60,13 @@ If necessary, create a local user to shadow the network user. Use `sudo adduser`
 
 ```
 # get the network user UID
-id <networkUser>
+NID=$(id -u <networkUser>)
 
 # now create a local user in the FNNDSC GID
 sudo adduser --gid 1102 <localUser>
 
 # edit the passwd file and update the local user UID 
-sudo vipw
+sudo usermod -u $NID <localUser> 
 
 #  finally, set the home dir ownership
 sudo chown -R <localUser>:1102 /home/<localUser>
