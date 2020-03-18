@@ -75,6 +75,8 @@ NUM=<someName> # NUM=rudolphpienaar
 NID=$(id -u $NUM)
 
 # now create a local user in the FNNDSC GID
+# I typically use ${LUN}1234 as the password, i.e. 'rudolph1234'
+# but 'fnndsc1234' is also acceptable. 
 sudo adduser --gid 1102 $LUN
 
 # edit the passwd file and update the local user UID 
@@ -208,7 +210,15 @@ sudo systemctl status vncserver@1
 
 ## Connecting to service
 
-To connect to the service is highly dependent on the client environment. 
+To connect to the service is highly dependent on the client environment. Once you've connected to the client, also open a terminal in the client VNC session, then, for a network user name of say 'rudolphpienaar'
+
+```
+cd ~/Desktop
+ln -s /neuro/users/rudolphpienaar .
+```
+
+Obviously use the correct network user in the above.
+
 
 ### VPN
 
