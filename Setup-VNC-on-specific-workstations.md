@@ -26,7 +26,7 @@ To install `xfce4`:
 apt install xfce4 xfce4-*
 ```
 
-and for Mate, 
+and for `mate`:
 
 ```
 apt install ubuntu-mate*
