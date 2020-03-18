@@ -63,7 +63,7 @@ If necessary, create a local user to shadow the network user. Use `sudo adduser`
 id <networkUser>
 
 # now create a local user in the FNNDSC GID
-sudo adduser -g 1102 <localUser>
+sudo adduser --gid 1102 <localUser>
 
 # edit the passwd file and update the local user UID 
 sudo vipw
