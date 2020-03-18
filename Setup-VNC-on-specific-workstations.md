@@ -72,7 +72,7 @@ NID=$(id -u $NUM)
 sudo adduser --gid 1102 $LUN
 
 # edit the passwd file and update the local user UID 
-sudo sed -e "s/^\($LUN:[^:]\):[0-9]*/\1:$NID/" /etc/passwd
+sudo sed -i -e "s/^\($LUN:[^:]\):[0-9]*/\1:$NID/" /etc/passwd
 
 #  finally, set the home dir ownership
 sudo chown -R $LUN:1102 /home/$LUN
