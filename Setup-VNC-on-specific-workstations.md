@@ -161,7 +161,7 @@ id --name -g $LUN
 For a local user, $LUN, do
 
 ```
-vnc_serviceCreate.sh -H /home/$LUN -U $LUN -g $(id --name $LUN)
+vnc_serviceCreate.sh -H /home/$LUN -U $LUN -g $(id --name -g $LUN)
 ```
 
 Copy the result text file into your clipboard. Usually this means just selecting it in the terminal. Now
