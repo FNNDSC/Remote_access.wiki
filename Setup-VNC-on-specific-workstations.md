@@ -12,7 +12,13 @@ Please consult that page for more detail. This document covers some distillation
 
 ## Initial steps
 
-Perform an update and upgrade
+First, on the target Linux host, perform an `update` and `upgrade`. The assumption is that the user you have used to log into the Linux host has `sudo` privilege. In all cases, the `toor` user on each Linux host has this privilege and it is recommended to use that user. So, to do this on host `titan` for example,
+
+```
+ssh toor@titan
+```
+
+and then 
 
 ```
 sudo apt update
@@ -144,7 +150,7 @@ and connect to the service from remote client (client connection is beyond the s
 
 ### Create a service file
 
-A helped script has been created, `vnc_serviceCreate.sh` that when run with appropriate flags will create a template script. 
+A helped script has been created, `vnc_serviceCreate.sh`, that when run with appropriate flags will create a template script. 
 
 Note, that on some machines the core group, `1102`, is called `grantlab` on others, `fnndsc`. Be sure to determine the correct group name for the machine you are on. Do a 
 
