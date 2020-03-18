@@ -78,6 +78,17 @@ sudo sed -i -e "s/^\($LUN:[^:]\):[0-9]*/\1:$NID/" /etc/passwd
 sudo chown -R $LUN:1102 /home/$LUN
 ```
 
+And for completeness sake, also do
+
+```
+sudo su - $LUN
+cp /net/pangea/home/rudolph/.bashrc* .
+cp /net/pangea/home/rudolph/.vim* .
+cp /net/pangea/home/rudolph/.git* .
+cp /net/pangea/home/rudolph/.ls* .
+ln -s /neuro/arch .
+```
+
 ## Run a server as the final user, create a password
 
 Having created the local user, do
