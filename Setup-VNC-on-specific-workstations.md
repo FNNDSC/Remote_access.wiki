@@ -119,6 +119,16 @@ Set script as executable
 chmod 755 ~/.vnc/xstartup
 ``` 
 
+## Quick 'n Dirty test
+
+Test as the local user:
+
+```
+vncserver :1 -geometry 1920x1080 -depth 24 -localhost no
+```
+
+and connect to the service from remote client (client connection is beyond the scope of this document).
+
 ## Setup a VNC service
 
 Edit the following file
