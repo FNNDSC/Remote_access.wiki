@@ -95,7 +95,7 @@ Kill server, if necessary
 vncserver -kill :1
 ```
 
-Use the following for `${LUN}/.vnc/xstartup`:
+Use the following for `~/.vnc/xstartup`:
 
 ```
 #!/bin/sh
