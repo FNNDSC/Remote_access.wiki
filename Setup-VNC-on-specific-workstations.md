@@ -146,6 +146,10 @@ vncserver :1 -geometry 1920x1080 -depth 24 -localhost no
 
 and connect to the service from remote client (client connection is beyond the scope of this document).
 
+*IT IS USUALLY OK TO END THE PROCESS HERE!*
+
+The following _Setup a VNC service to start at boot_  is optional. Feel free to skip ahead to _Connecting to service_.
+
 ## Setup a VNC service to start at boot
 
 ### Create a service file
