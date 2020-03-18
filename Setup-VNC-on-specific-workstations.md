@@ -82,7 +82,7 @@ And for completeness sake, also do
 
 ```
 sudo su - $LUN
-cp /net/pangea/home/rudolph/.bashrc* .
+cp /net/pangea/home/rudolph/.bash* .
 cp /net/pangea/home/rudolph/.vim* .
 cp /net/pangea/home/rudolph/.git* .
 cp /net/pangea/home/rudolph/.ls* .
