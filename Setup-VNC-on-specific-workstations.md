@@ -185,5 +185,42 @@ You can verify that it started with this command:
 sudo systemctl status vncserver@1
 ```
 
+## Connecting to service
+
+To connect to the service is highly dependent on the client environment. 
+
+### VPN
+
+In most case for the FNNDSC, assume that users can VPN in. Then, from their local client, they simply need to VNC to whatever the Linux host is and the port, `590X` where `X` is the `:X` specified to the server. In most cases this will be `1`, so `5901`.
+
+So, to connect to a VNC service on `pangea` that was started with a `:1`
+
+```
+xtightvncviewer pangea.tch.harvard.edu::5901
+```
+
+### ssh tunnels
+
+Using ssh tunnels is faster and more reliable than VPN and for advanced use. Setting up these tunnels is beyond the scope of this document, but assuming that a tunnel has been setup from the client machine such that
+
+```
+client:25901 ---> FNNDSC_linux_machine:5901
+```
+
+simply do
+
+```
+xtightvncviewer localhost::25901
+```
+
+## Troubleshoot
+
+Sometimes the `systemctl` might not work. In that case, as the end user, simply start the service in a terminal manually:
+
+```
+vncserver :1 -geometry 1920x1080 -depth 24 -localhost no
+```
+
+and just exit the terminal. The service will keep running.
 
 _-30-_
