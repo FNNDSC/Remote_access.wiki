@@ -28,6 +28,12 @@ Use tigervnc
 sudo apt install tigervnc-*
 ```
 
+Or RealVNC
+
+```
+sudo apt install tightvncserver
+```
+
 ## Run a server as the final user, create a password
 
 Follow 'Step 2 -- Configuring the VNC server' [here](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-18-04).
