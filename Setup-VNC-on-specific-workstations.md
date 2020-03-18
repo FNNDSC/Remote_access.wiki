@@ -16,8 +16,20 @@ Perform an update and upgrade
 
 ```
 sudo apt update
+sudo apt upgrade
 sudo bash
+```
+
+To install `xfce4`:
+
+```
 apt install xfce4 xfce4-*
+```
+
+and for Mate, 
+
+```
+apt install ubuntu-mate*
 ```
 
 ## Install the VNC server
