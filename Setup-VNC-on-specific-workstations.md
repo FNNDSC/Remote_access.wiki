@@ -10,6 +10,17 @@ For the most part, the instructions below were lifted from [here](https://www.di
 
 Please consult that page for more detail. This document covers some distillations and little by way of explanation.
 
+## How to read this document
+
+The commands to `type` into a terminal are presented in a code block
+
+```
+# like this
+someCommand --with flags
+```
+
+Commands appear inline, `like this` are *not* supposed to be typed into a terminal but are presented for illustrative purposes.
+
 ## Initial steps
 
 First, on the target Linux host, perform an `update` and `upgrade`. The assumption is that the user you have used to log into the Linux host has `sudo` privilege. In all cases, the `toor` user on each Linux host has this privilege and it is recommended to use that user. So, to do this on host `titan` for example,
