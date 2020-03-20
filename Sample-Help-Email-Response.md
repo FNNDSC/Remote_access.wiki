@@ -15,7 +15,7 @@ These instructions are a bit verbose, so the "Too Long; Didn't Read", aka TL;DR:
 
 *******************************
 1. VPN into BCH
-2. Point your local VNCviewer to your Linux host on port 5901.
+2. Point your local VNCviewer to <yourLinuxHost> on port 5901.
 *******************************
 
 The Detailed Instructions:
