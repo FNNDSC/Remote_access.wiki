@@ -167,7 +167,7 @@ The following _Setup a VNC service to start at boot_  is optional. Feel free to 
 
 ### Create a service file
 
-A helped script has been created, `vnc_serviceCreate.sh`, that when run with appropriate flags will create a template script. 
+A helper script has been created, `vnc_serviceCreate.sh`, that when run with appropriate flags will create a template script. 
 
 Note, that on some machines the core group, `1102`, is called `grantlab` on others, `fnndsc`. Be sure to determine the correct group name for the machine you are on. Do a 
 
