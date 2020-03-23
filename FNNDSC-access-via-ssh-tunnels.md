@@ -49,7 +49,7 @@ You will see a number of `ssh` tunnels being created. If you use the same `ssh` 
 
 ## Tunnels are up. Now what?
 
-### Access FNNDSC hosts by ssh to a localhost port
+### Access FNNDSC hosts by `ssh` to a localhost port
 
 With tunnels created, you can access FNNDSC machines by `ssh` to the appropriate `localhost` port. For example, to access the Linux host `pretoria`, do
 
@@ -57,6 +57,8 @@ With tunnels created, you can access FNNDSC machines by `ssh` to the appropriate
 # Obviously replace "you" with a valid username
 ssh -X -p 4215 you@localhost 
 ```
+
+For a full map of the reverse connections, consult the script `mcheck-ssh-crystal.bash`.
 
 ### Mount the remote `/neuro` tree to your local computer
 
