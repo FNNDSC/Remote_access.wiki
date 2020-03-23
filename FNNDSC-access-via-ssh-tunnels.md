@@ -6,7 +6,7 @@ While VPN access to BCH is available and supported, in some instances, especiall
 
 ## Access via ssh tunnels
 
-This page describes an alternate way to access FNNDSC BCH Linux space using ssh tunnels maintained by the FNNDSC. Essentially, we access the FNNDSC via tunnels through an FNNDSC rack mounted server housed in the Harvard BioGRID.
+This page describes an alternate way to access FNNDSC BCH Linux space using `ssh` tunnels maintained by the FNNDSC. Essentially, we access the FNNDSC via tunnels through an FNNDSC rack mounted server housed in the Harvard BioGRID.
 
 ## What should my "home" setup be?
 
@@ -45,4 +45,51 @@ Assuming that the `~/arch/scripts` directory is on your path, you simply do
 mcheck-ssh-toBCHvia_crystal.bash
 ```
 
-You will see a number of `ssh` tunnels being created.
+You will see a number of `ssh` tunnels being created. If you use the same `ssh` credentials at home, and on `xtal200` and on the FNNDSC, then the tunnels will all open without prompting you for any passwords. Contact the FNNDSDC admins for more information on passwordless `ssh`.
+
+## Tunnels are up. Now what?
+
+### Access FNNDSC hosts by ssh to a localhost port
+
+With tunnels created, you can access FNNDSC machines by `ssh` to the appropriate `localhost` port. For example, to access the Linux host `pretoria`, do
+
+```
+# Obviously replace "you" with a valid username
+ssh -X -p 4215 you@localhost 
+```
+
+### Mount the remote `/neuro` tree to your local computer
+
+This part is actually very cool. You can mount the FNNDSC `/neuro` tree to your local computer as if it were in the FNNDSC lab.
+
+On Ubuntu, you need to
+
+```
+# Install sshfs... no Mac you can use homebrew or macports
+sudo apt install sshfs
+
+# Make a mount point for the FNNDSC /net
+mkdir /net 
+
+# And create a link.
+# Note, this link will be dead in the beginning
+ln -s /net/fnndsc.tch.harvard.edu/neuro  
+```
+
+Once `sshfs` has installed, you can mount the remote filesystem over the `ssh` tunnel. You will need to know your FNNDSC user id. Find this by `ssh`ing into an FNNDSC Linux computer and doing
+
+```
+id -u
+```
+
+```
+# Replace the <UID> below with the number from the above command, and
+# of course the "you" with your login name
+sudo sshfs -o uid=<UID>,gid=1102,allow_other,port=4215 you@localhost:/net /net
+```
+
+Now, on your local home computer you can see the whole `/neuro` tree as though you were in the FNNDSC. Pretty cool.
+
+# Ends
+
+_-30-_
