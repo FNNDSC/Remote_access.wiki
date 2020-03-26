@@ -11,7 +11,7 @@ For the most part, FNNDSC admins will do a lot of the background work and email 
 * Request `ssh` tunnel access via email to `dev@babymri.org`.
 * Typically an FNNDSC admin will get to you with a tarball of your FNNDSC `~/.ssh` dir and will have created an account for you on `xtal200.harvard.edu` using your FNNDSC network name and your FNNDSC `~/.ssh` dir.
 * With this setup, you can checkout the FNNDSC github `scripts` repo, run `mcheck-ssh-crystal.bash` and tunnels will automatically be created.
-* Do an `ssh <you>@localhost:4215 to log into `pretoria.tch.harvard.edu` 
+* Do an `ssh <you>@localhost:4215` to log into `pretoria.tch.harvard.edu` 
 
 # Detail overview
 
