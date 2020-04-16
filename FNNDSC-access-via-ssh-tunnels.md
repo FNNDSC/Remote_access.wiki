@@ -48,7 +48,9 @@ cd arch
 git clone https://github.com/FNNDSC/scripts.git
 ``` 
 
-Assuming that the `~/arch/scripts` directory is on your path, you simply do
+This next line is important. You need to edit the script `mcheck-ssh-toBCHvia_crystal.bash` and replace all the text "rudolphpienaar" with your FNNDSC Linux login name. Usually this is simply <yourFirstName>.<yourLastName>.
+
+Now, assuming that the `~/arch/scripts` directory is on your path, you simply do
 
 ```
 mcheck-ssh-toBCHvia_crystal.bash
