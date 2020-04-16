@@ -2,7 +2,7 @@
 
 ## Abstract
 
-While VPN access to BCH is available and supported, in some instances, especially for Linux hosts at home, VPN support is spotty and slow. This page describes an alternate way to access FNNDSC BCH Linux space using `ssh` tunnels maintained by the FNNDSC. Essentially, we access the FNNDSC via tunnels through an FNNDSC rack mounted server housed in the Harvard BioGRID.
+While VPN access to BCH is available and supported, it is far from "reliable" if you have Linux at home. Linux VPN support at BCH is spotty and slow, and as of writing BCH uses a vendor that seems to have no concept of supporting modern Ubuntu distros. This page describes an alternate way to access FNNDSC BCH Linux space using `ssh` tunnels maintained by the FNNDSC. Essentially, we access the FNNDSC via tunnels through an FNNDSC rack mounted server housed in the Harvard BioGRID.
 
 For the most part, FNNDSC admins will do a lot of the background work and email you a tar archive of your FNNDSC `~/.ssh` directory. Simply unpack this tar file on your local Mac or Linux and you should in principle be good to go.
 
@@ -10,7 +10,7 @@ For the most part, FNNDSC admins will do a lot of the background work and email 
 
 * Request `ssh` tunnel access via email to `dev@babymri.org`.
 * Typically an FNNDSC admin will get to you with a tarball of your FNNDSC `~/.ssh` dir and will have created an account for you on `xtal200.harvard.edu` using your FNNDSC network name and your FNNDSC `~/.ssh` dir.
-* With this setup, you can checkout the FNNDSC github `scripts` repo, run `mcheck-ssh-crystal.bash` and tunnels will automatically be created.
+* With this setup, you can checkout the FNNDSC github `scripts` repo, run `mcheck-ssh-toBCHvia_crystal.bash` and tunnels will automatically be created.
 * Do an `ssh <you>@localhost:4215` to log into `pretoria.tch.harvard.edu` 
 
 # Detail overview
