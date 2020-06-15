@@ -79,8 +79,8 @@ Create the file `/usr/local/bin/x11vnc_wrapper.sh`:
 
 for sddm_auth in /var/run/sddm/\{*\}; do
   x11vnc -display :0 -auth $sddm_auth -rfbauth /etc/x11vnc/passwd
-  # if user logs out, x11vnc will crash with exit code 3
   status=$?
+  # if user logs out, x11vnc will crash with exit code 3
   if [ "$status" = "3" ]; then
     status=0
   fi
