@@ -10,7 +10,8 @@ The physical X display, i.e. connected to the desktop monitor on your office des
 
 ### The Problem With TigerVNCServer
 
-TigerVNCServer cannot run as FNNDSC network (LDAP) user accounts. The workaround is to create a local user which shadows the network account's UID.
+TigerVNCServer cannot run as FNNDSC network (LDAP) user accounts. The workaround is to create a local user which shadows the network account's UID. This leads to permission bugs, especially with PolicyKit.
+Moreover, users might get confused about their login name and `$HOME` folder.
 
 ### SDDM Over VNC Using x11vnc
 
