@@ -85,6 +85,12 @@ vncconfig -iconic &
 
 Its contents will be different depending on which desktop environment you want.
 
+3. Mark `xstartup` as executable
+
+```bash
+chmod +x ~/.vnc/xstartup
+```
+
 ### XFCE
 
 Install XFCE4. It's a lighter desktop environment than GNOME, saving you precious network bandwidth.
