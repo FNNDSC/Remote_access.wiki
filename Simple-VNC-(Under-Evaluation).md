@@ -130,3 +130,41 @@ By default, the display number is `:1` and the server listens on `5901`. These w
 $> tac ~/.vnc/shaka.tch.harvard.edu\:1.log | grep -m 1 port
  vncext:      Listening for VNC connections on all interface(s), port 5901
 ```
+
+# Client
+
+Any VNC client should work. `xtigervncviewer` is best supported.
+
+![tigervncviewer](https://user-images.githubusercontent.com/20404439/85556800-3213e100-b5f5-11ea-8d04-9224c0891710.png)
+
+# Advanced
+
+## Display Quality
+
+The display size should resize automatically to match the `xtigervncviewer` window.
+It can also be set manually using `vncserver -geometry 1400x900`
+
+Lowering the color depth might further improve performance. `vncserver -depth 8`
+
+## SSH Tunnel
+
+VNC itself is not secure, so the best practice is to use SSH tunnels.
+
+1. Omit the option `-localhost no`
+2. SSH tunnel `ssh -N -L localhost:5901:localhost:5901 shaka`
+
+Since we are using a better security measure anyways, let's skip the VNC password altogether.
+
+```bash
+vncserver -SecurityTypes none
+```
+
+## Log Out
+
+Make sure the command to start your desktop environment (`exec dbus-launch startxfce4`) is the last line of `~/.vnc/xstartup`, and that it is set to run as a foreground process (doesn't have `&` at the end).
+
+```bash
+vncserver -autokill
+```
+
+The `-autokill` option will tell tigervncserver to exit when `~/.vnc/xstartup` is done running.
