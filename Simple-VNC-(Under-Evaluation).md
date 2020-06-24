@@ -34,8 +34,6 @@ Reasons why it's bad:
 - direct editing of `/etc/passwd`
 - confusion about `$HOME`
 
-tigervnc-standalone-server
-
 # Installation
 
 ```bash
