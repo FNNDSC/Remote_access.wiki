@@ -34,13 +34,13 @@ Reasons why it's bad:
 - direct editing of `/etc/passwd`
 - confusion about `$HOME`
 
-# Installation
+# Setup
+
+## Installation
 
 ```bash
 sudo apt install tigervnc-standalone-server
 ```
-
-# Setup
 
 ## Background
 
