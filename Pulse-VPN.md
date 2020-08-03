@@ -11,13 +11,9 @@ The official Pulse client for Linux is buggy and clunky, and not easy to obtain.
 
 # OpenConnect
 
-Openconnect is an open source CLI client available in your distro's repos.
+Openconnect is an open source CLI client available in your distro's repos. It's a bit clunky but it is reliable.
 
-```bash
-sudo apt install openconnect
-```
-
-It's a bit clunky but it is reliable. Check the version:
+The version provided by Ubuntu's repos is out of date! v8.05-1 will **not** work with *vpn.childrens.harvard.edu*. Please upgrade to at least v8.10.
 
 ```
 $ openconnect --version
