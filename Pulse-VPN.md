@@ -17,7 +17,16 @@ Openconnect is an open source CLI client available in your distro's repos.
 sudo apt install openconnect
 ```
 
-It's a bit clunky but it is reliable.
+It's a bit clunky but it is reliable. Check the version:
+
+```
+$ openconnect --version
+OpenConnect version v8.10
+Using GnuTLS 3.6.14. Features present: PKCS#11, RSA software token, HOTP software token, TOTP software token, Yubikey OATH, System keys, DTLS, ESP
+Supported protocols: anyconnect (default), nc, gp, pulse
+```
+
+Attempt to log in:
 
 ```
 sudo openconnect --protocol=pulse https://vpn.childrens.harvard.edu/
