@@ -49,8 +49,38 @@ Other than conveying that `MatLAB` didn't work, this message is really little of
 ```
 Dear dev -
 
-My user name is rudolphpienaar and I tried to run MatLAB on my computer called `pangea`.
+My user name is rudolphpienaar and I tried to run MatLAB on my computer called `pangea`. This is what happened:
 
+[rudolph@pangea:x86_64-Linux]~$>Matlab
+Matlab: command not found
+[rudolph@pangea:x86_64-Linux]~$>
+
+Can you help with this?
 ```
+
+This email gives us enough information to completely replicate your failure. We know your `username`, we know what computer `pangea` you used, and there is copy/paste from the terminal showing the command you typed and also the response from the terminal. We can work with this and get it fixed quickly.
+
+### OK -- what's the deal with screenshots?
+
+Your gut instinct might be to take a screenshot of what is on your computer screen. Weirdly this is actually less useful in many situations, especially when the issue is something to do with a command you typed in the terminal.
+
+Why?
+
+#### Pictures look pretty but we have to type out whatever text the picture contains
+
+For a start, if you take a pic the actual "text" in that pic can't be copy/pasted by us. We have to manually type in what you typed while looking at your pretty-but-not-that-useful screenshot. It is so much quicker and easier to just click on text in the email you send and copy paste that ourselves.
+
+#### Pictures only work with an email client that shows pictures
+
+Sometimes a `dev` person might be reading email on a text-only email client. Or the email client might not show pictures for security reasons and the `dev` person needs to download and then open the picture. All for the sake of seeing a picture when a simply copy/paste would have worked.
+
+#### You guys are lazy, right?
+
+Yep. Guilty.
+
+#### Pictures cannot be searched
+
+If you put the error text in an email body then future references to that same error can be searched and consulted. Pictures can't be searched.
+
 
 
