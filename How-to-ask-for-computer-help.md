@@ -93,4 +93,11 @@ If you put the error text in an email body then future references to that same e
 
 Having said all this, if your help issue has nothing to do with something in a terminal (90% of our requests are terminal related), then by all means if a screenshot would help, please send it!
 
+## You made it!
+
+You got to the bottom of this document despite the TL;DR! Well done! Here's a reward for you!
+
+https://www.binarytides.com/linux-fun-commands/
+
+_-30-_
 
