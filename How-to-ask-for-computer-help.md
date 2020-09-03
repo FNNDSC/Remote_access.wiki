@@ -53,7 +53,10 @@ Other than conveying that `MatLAB` didn't work, this message is really little of
 ```
 Dear dev -
 
-My user name is rudolphpienaar and I tried to run MatLAB on my computer called `pangea`. This is what happened:
+My user name is rudolphpienaar and I tried to run MatLAB on my computer 
+called `pangea`. 
+
+This is what happened:
 
 [rudolph@pangea:x86_64-Linux]~$>Matlab
 Matlab: command not found
