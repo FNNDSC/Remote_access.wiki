@@ -41,12 +41,15 @@ Well, if something goes wrong with some program, frustrating as it is, an email 
 #### Warning, this an example of a bad email:
 
 ```
-Dear dev -
+Greetings 1337ers! 
 
 I tried to run MatLAB and it didn't work. Please help! 
+
+Peaz out
+
 ```
 
-Other than conveying that `MatLAB` didn't work, this message is really little of anything that anyone can help with. We have to come back to and ask all sorts of questions to get more info, and none of us feel like doing that dance, so the message probably lingers for a while too before being answered.
+Other than the amusing slang, this message only conveys that `MatLAB` didn't work. It offers little of anything that anyone can help with. We have to come back to and ask all sorts of questions to get more info, and none of us feel like doing that dance, so the message probably lingers for a while too before being answered.
 
 #### Here is a better email help request:
 
