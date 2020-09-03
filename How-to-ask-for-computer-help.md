@@ -24,7 +24,7 @@ When asking for computer help, please do the following:
 
 ### We get it
 
-You just want to get your work done and now something _computer_ related isn't working. It's frustrating. Even worse, it's something Linux related and though you consider yourself half-way capable on Windows (or even MacOS) you really have no freaking clue on Linux. Usually when something "breaks" it looks like arcane hacker stuff all over the screen. Or you simply have no idea.
+You just want to get your work done and now something _computer_ related isn't working. Uggghhh... It's soooo frustrating. Even worse, it's something Linux related and though you consider yourself half-way capable on Windows (or even MacOS) you really have no freaking clue on Linux. Usually when something "breaks" it looks like arcane hacker stuff all over the screen. Or you simply have no idea.
 
 ### We are here to help
 
