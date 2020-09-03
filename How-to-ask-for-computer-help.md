@@ -13,7 +13,7 @@ When asking for computer help, please do the following:
 ***
 * **HELP US HELP YOU**
 * Please send all requests to `dev@babymri.org` and _NOT_ direct emails to  folks on the Advanced Computing Group team.
-* Use text (please no screenshots unless *absolutely necessary*
+* Use text (please no screenshots unless *absolutely necessary*)
 * Copy/paste information from your terminal into the email body:
     * The computer you tried the command on
     * The command you typed
@@ -29,6 +29,10 @@ You just want to get your work done and now something _computer_ related isn't w
 ### We are here to help
 
 The `dev` group is here to help with this and more. Since, however, we are all busy -- and "IT" support isn't our main job, helping us help you really goes a long way. Of course, anything FNNDSC computer related does come to us. The hospital IT will not support any FNNDSC computers since they are setup to run specialized research software.
+
+### OK, and you don't want us to send emails to `dev` folks directly?
+
+Preferably not. The reason for that is sending to the whole team means (hopefully) that someone from a larger pool of folks can see and get to your issue. Also, we can best track issues if sent to the `dev` mailing list. If we note a consistent issue affecting multiple people, we can best see this when the main list is emailed. If you keep sending emails to one person that information might be lost.
 
 ### What's this "Help us help you" thing?
 
@@ -82,5 +86,8 @@ Yep. Guilty.
 
 If you put the error text in an email body then future references to that same error can be searched and consulted. Pictures can't be searched.
 
+### Sometimes, though, a screenshot is good
+
+Having said all this, if your help issue has nothing to do with something in a terminal (90% of our requests are terminal related), then by all means if a screenshot would help, please send it!
 
 
