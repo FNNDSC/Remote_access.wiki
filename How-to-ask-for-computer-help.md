@@ -14,8 +14,12 @@ When asking for computer help, please do the following:
 * **HELP US HELP YOU**
 * Please send all requests to `dev@babymri.org` and _NOT_ direct emails to  folks on the Advanced Computing Group team.
 * Use text (please no screenshots unless *absolutely necessary*)
-* Copy/paste information from your terminal into the email body:
-    * The computer you tried the command on
+* Use your words. Please describe as explicitly as possible what you did.
+* The following facts, ideally, would be great:
+    * Your username
+    * The computer on which you tried the command
+    * The OS of your computer
+    * The computer you tried to access
     * The command you typed
     * The response received
 ***
@@ -56,10 +60,16 @@ Other than the amusing slang, this message only conveys that `MatLAB` didn't wor
 ```
 Dear dev -
 
-My user name is rudolphpienaar and I tried to run MatLAB on my computer 
-called `pangea`. 
+(* Your username *)
+(* The computer on which you tried the command *)
+(* The OS of your computer *)
+
+My username is `rudolphpienaar` and I tried to run `MatLAB` on my FNNDSC computer called `pangea` running Ubuntu.
 
 This is what happened:
+
+(* The command you typed *)
+(* The response you got *)
 
 [rudolph@pangea:x86_64-Linux]~$>Matlab
 Matlab: command not found
@@ -69,6 +79,54 @@ Can you help with this?
 ```
 
 This email gives us enough information to completely replicate your failure. We know your `username`, we know what computer `pangea` you used, and there is copy/paste from the terminal showing the command you typed and also the response from the terminal. We can work with this and get it fixed quickly.
+
+
+### Connections matter!
+
+Remember that we are not behind your computer screen. We can only read your words describing the situation. Here's another email example that is less that fully useful:
+
+#### Why words are important
+
+```
+Dear dev --
+
+My name is Elliot Easton and I tried to connect to the computer called titan and get a invalid credential error. Please help.
+```
+
+Ok, this is a better email, but missing some key components. Most importantly *how did you try and connect*? _Was it in a terminal? Was it via a web browser?_ Unless you tell us, we have no way of knowing.
+
+#### Ok, Elliot, here's a better request
+
+```
+Dear dev --
+
+Perhaps you know me as the lead guitarist of the hit group "The Cars"? Yes, Elliot Easton here.
+
+(* Your username *)
+My FNNDSC login user is `elliot.easton`.
+
+(* The computer on which you tried the command *)
+Anyway, I'm on my home computer and I've VPN'd into the BCH network.
+
+(* The OS of your computer *)
+My home computer runs Ubuntu Linux.
+
+(* The computer you tried to access *)
+I tried to access the Chris service on chris-tmp.tch.harvard.edu
+
+(* The command you typed *)
+I typed "chris-tmp.tch.harvard.edu" into my chrome browser
+
+(* The response you got *)
+In the browser window I got a error that read:
+
+"Cannot connect to service. Remote server responded with service down"
+
+Thanks!
+
+PS: Support me on spotify!
+```
+
 
 ### OK -- what's the deal with screenshots?
 
