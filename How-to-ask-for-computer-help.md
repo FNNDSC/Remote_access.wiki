@@ -83,14 +83,15 @@ This email gives us enough information to completely replicate your failure. We 
 
 ### Connections matter!
 
-Remember that we are not behind your computer screen. We can only read your words describing the situation. Here's another email example that is less that fully useful:
+Remember that we are not behind your computer screen. We can only read your words describing the situation. Here's another email example that is less than fully useful:
 
 #### Why words are important
 
 ```
 Dear dev --
 
-My name is Elliot Easton and I tried to connect to the computer called titan and get a invalid credential error. Please help.
+My name is Elliot Easton and I tried to connect to the computer called 
+titan and get a invalid credential error. Please help.
 ```
 
 Ok, this is a better email, but missing some key components. Most importantly *how did you try and connect*? _Was it in a terminal? Was it via a web browser?_ Unless you tell us, we have no way of knowing.
