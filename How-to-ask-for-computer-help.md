@@ -63,13 +63,17 @@ Dear dev -
 (* Your username *)
 (* The computer on which you tried the command *)
 (* The OS of your computer *)
-
-My username is `rudolphpienaar` and I tried to run `MatLAB` on my FNNDSC computer called `pangea` running Ubuntu.
-
-This is what happened:
-
 (* The command you typed *)
 (* The response you got *)
+
+My username is `rudolphpienaar` and I tried to run `MatLAB` on my FNNDSC 
+computer called `pangea` running Ubuntu.
+
+This is what I typed:
+
+$>Matlab
+
+This is what happened:
 
 [rudolph@pangea:x86_64-Linux]~$>Matlab
 Matlab: command not found
