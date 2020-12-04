@@ -78,7 +78,7 @@ This part is actually very cool. You can mount the FNNDSC `/neuro` tree to your 
 On Ubuntu, you need to
 
 ```
-# Install sshfs... no Mac you can use homebrew or macports
+# Install sshfs... on Mac you can use homebrew or macports
 sudo apt install sshfs
 
 # Make a mount point for the FNNDSC /net
