@@ -1,0 +1,51 @@
+== Problem
+
+VPN users join the network as `172.18.XXX.XXX/32` which collides with the default address space used by dockerd (the docker daemon).
+
+See your IP addresses with
+
+[source,bash]
+----
+ip addr show
+----
+
+NOTE: you may have some or none of these.
+
+|===
+| Name | Purpose
+
+| `enp3s0` | wired "Ethernet" connection
+| `wlp2s0` | wireless "WiFi" connection
+| `tun0` | VPN connection
+| `docker0` | docker network default bridge
+| `docker_gwbridge` | docker swarm
+|===
+
+== Solution
+
+WARNING: these are examples, don't choose arbitrary addresses and make sure no containers are running.
+
+Edit `/etc/docker/daemon.json`
+
+`bip` is for `docker0` https://docs.docker.com/network/bridge/#configure-the-default-bridge-network
+
+`default-address-pools` is for `docker-gwbridge` https://docs.docker.com/engine/swarm/swarm-mode/#configuring-default-address-pools
+
+[source,json]
+----
+{
+  "bip": "192.168.3.5/24",
+  "default-address-pools": [
+    { "base": "192.168.200.0/24","size":24 }
+  ]
+}
+----
+
+## Restart Docker
+
+[source,bash]
+----
+docker swarm leave --force
+docker network rm docker_gwbridge
+systemctl restart docker
+----
