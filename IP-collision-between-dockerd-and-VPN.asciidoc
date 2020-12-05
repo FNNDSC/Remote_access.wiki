@@ -21,7 +21,57 @@ NOTE: you may have some or none of these.
 | `docker_gwbridge` | docker swarm
 |===
 
-== Solution
+== Temporary Workaround
+
+Use SSH jump hosts and tunnels.
+
+e.g. "shaka" is reachable, "pretoria" is not:
+
+[source,bash]
+----
+ssh -J user.name@shaka user.name@pretoria
+----
+
+Preferences can be saved too
+
+.~/.ssh/config
+[source,bash]
+----
+Host pretoria
+    HostName pretoria.tch.harvard.edu
+    ProxyJump shaka.tch.harvard.edu
+    User user.name
+----
+
+Now you can simply
+
+[source,bash]
+----
+ssh pretoria
+----
+
+Its equivalent to the full command above.
+
+==== Tunneling
+
+If you want a port on "pretoria:5901" to be accessible on "localhost:9000"
+
+===== Background
+
+Ports are how you access "servers" e.g. "VNC Server" usually runs on port 5900 or 5901, SSH runs on 22, Jupyter Notebook on 8888.
+
+===== Example
+
+[source,bash]
+----
+ssh -J user.name@shaka -L localhost:9000:pretoria:5901 user.name@pretoria
+----
+
+TIP: useful for hardening! On pretoria, bind servers to the address `127.0.0.1` and forward ports securely using `-L localhost:9000:localhost:5901`
+
+
+
+== Permanent Fix
 
 WARNING: these are examples, don't choose arbitrary addresses and make sure no containers are running.
 
