@@ -30,7 +30,7 @@ NOTE: you may have some or none of these.
 
 == Permanent Fix
 
-WARNING: these are examples, don't choose arbitrary addresses and make sure no containers are running.
+WARNING: these are examples -- choose IP addresses that make sense for you, and any running containers will need to be reconnected.
 
 Edit `/etc/docker/daemon.json`
 
