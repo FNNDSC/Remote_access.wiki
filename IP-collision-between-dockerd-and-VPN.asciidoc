@@ -4,9 +4,7 @@ VPN users join the network as `172.18.XXX.XXX/32` which collides with the defaul
 
 === Layman Explanation
 
-Alice @172.18.0.2 wants to `ping` Bob @10.0.0.2. The network router is able to transmit Alice's message to Bob. But when Bob tries to respond to Alice, the message gets lost. Bob's response is to 172.18.0.2, it ends up getting routed to the wrong subnet because the address 172.18.0.2 is used by Bob's dockerd.
-
-This is like if Bob were to send a letter to Alice at "Tremont St" and the letter ends up in Cambridge instead of Boston. the solution is to rename one "Tremont St" in Boston to "192.169.200.0/24 St."
+Picture Alice is trying to reach Bob who lives on "Tremont St" in Cambridge, but Alice's message gets lost in "Tremont St" of Boston instead. The solution is to rename the "Tremont St" of Cambridge to "192.169.200.0/24 St."
 
 
 === Troubleshooting
