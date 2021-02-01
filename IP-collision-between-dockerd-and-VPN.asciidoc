@@ -43,7 +43,7 @@ Edit `/etc/docker/daemon.json`
 {
   "bip": "192.168.3.5/24",
   "default-address-pools": [
-    { "base": "192.168.200.0/24","size":24 }
+    { "base": "192.168.200.0/22","size":26 }
   ]
 }
 ----
