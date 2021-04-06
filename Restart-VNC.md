@@ -4,12 +4,15 @@
 This page documents some instructions on how to restart a "stuck" VNC session, usually presenting with an additional login dialog box.
 
 ## Use case
+
 Sometimes, a VNC session to a remote machine will open up with what looks like the login screen to the computer. In this case, the session also seems to disregard any password unlocks.
 
 ## Probable cause
+
 This is often the result of a VNC session that has the screensaver enabled. It is a good idea to disable the screensaver and lockscreen of the VNC session. These are not necessary at all.
 
 ### Disable screensaver and lockscreen
+
 Assuming a working VNC session, and a `mate` desktop environment (the default for FNNDSC VNC sessions), hit the `Menu` on the top left of the session screen (note in some environments it might say `Applications`). In either case, select the `Control Center` from the drop down.
 
 In the `Control Center`, in the `Filter` text input box, type `screensaver`, and choose the resulting configuration component.
@@ -30,13 +33,14 @@ ssh you@yourcomputer.tch.harvard.edu
 Once you have ssh'd in, kill and restart the VNC server:
 
 ```
-vncserver -kill :1 
+vncserver -list     # take note of which display it's running on
+vncserver -kill :1  # example, if display is :1
 ```
 
 and then restart it:
 
 ```
-vncserver :1 -geometry 1920x1080 -depth 24 -localhost no
+vncserver -localhost no
 ```
 
 Fun fact... see the `-geometry 1920x1080`? If you want, you can set the "size" of the desktop by just using different dimensions there.
