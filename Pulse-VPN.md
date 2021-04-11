@@ -50,6 +50,8 @@ Please enter your secondary token information:
 
 It is asking for your 2FA code, sent to the cell phone number you entered in PeopleSoft.
 
+WARNING: Pulse VPN does _not_ use Duo.
+
 Type the correct response.
 Next you should see
 
