@@ -9,7 +9,7 @@ The official Pulse client for Linux is buggy and clunky, and not easy to obtain.
 
 # OpenConnect
 
-Openconnect is an open source CLI client available in your distro's repos. It's a bit clunky but it is reliable.
+Openconnect is an open source CLI client available in your distro's repos.
 
 You need at least version 18.10, available in Ubuntu 20.10 (groovy) or Arch Linux.
 Older versions such as v8.05-1 will **not** work with *vpn.childrens.harvard.edu*. Please upgrade to at least v8.10.
