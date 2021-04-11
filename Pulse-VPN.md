@@ -1,5 +1,3 @@
-First, you need a Gridcard.
-
 BCH does not officially support a Linux client for Pulse Secure VPN (Pulse).
 
 The official Pulse client for Linux is buggy and clunky, and not easy to obtain. You can try getting it from
@@ -42,12 +40,7 @@ Token code request:
 Please enter your secondary token information:
 ```
 
-Now it's asking you for a Gridcard response. To actually view the challenge you need to first make an invalid submission, e.g. <kbd>A</kbd> <kbd>Enter</kbd>
-
-```
-Failed authentication for user default/CH21XXXX. Invalid response to a challenge. Enter a response to the grid challenge [A1] [A4] [D5] [F5] using a card with serial number [REDACTED].
-Please enter response:
-```
+It is asking for your 2FA code, sent to the cell phone number you entered in PeopleSoft.
 
 Type the correct response.
 Next you should see
