@@ -43,8 +43,6 @@ and then restart it:
 vncserver -localhost no
 ```
 
-Fun fact... see the `-geometry 1920x1080`? If you want, you can set the "size" of the desktop by just using different dimensions there.
-
 ## Final notes
 Our suspicion for this behavior stems from a slight mismatch between the desktop environment for VNC, `mate` and the login session for the computer.
 
