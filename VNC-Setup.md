@@ -21,19 +21,6 @@ chmod +x ~/.vnc/xstartup
 vncserver -localhost no
 ```
 
-# Motivation
-
-Current guide is messy.
-
-https://github.com/FNNDSC/Remote_access/wiki/Setup-VNC-on-specific-workstations
-
-Reasons why it's bad:
-
-- creation of local user account to run VNC
-- shadowing of network user's UID
-- direct editing of `/etc/passwd`
-- confusion about `$HOME`
-
 # Setup
 
 ## Installation
