@@ -1,3 +1,9 @@
+# Deprecation Notice
+
+These instructions are known to cause bugs and headaches.
+
+See instead: https://github.com/FNNDSC/Remote_access/wiki/VNC-Setup
+
 # VNC Setup on FNNDSC Linux workstations
 
 ## Abstract
