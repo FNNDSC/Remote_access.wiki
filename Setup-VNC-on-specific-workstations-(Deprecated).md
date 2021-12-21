@@ -4,6 +4,13 @@ These instructions are known to cause bugs and headaches.
 
 See instead: https://github.com/FNNDSC/Remote_access/wiki/VNC-Setup
 
+Reasons why it's bad:
+
+- creation of local user account to run VNC
+- shadowing of network user's UID
+- direct editing of `/etc/passwd`
+- confusion about `$HOME`
+
 # VNC Setup on FNNDSC Linux workstations
 
 ## Abstract
