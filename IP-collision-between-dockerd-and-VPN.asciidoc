@@ -57,6 +57,7 @@ docker network rm docker_gwbridge
 systemctl restart docker
 ----
 
+Existing docker networks will _not_ be changed, and will probably have to be deleted. Easiest route is to simply delete everything. Alternatively, you can inspect and delete individual networks using the `docker network` command.
 
 == Temporary Workaround
 
