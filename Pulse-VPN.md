@@ -1,13 +1,12 @@
-BCH does not officially support a Linux client for Pulse Secure VPN (Pulse).
+The official client for Pulse Secure VPN can be downloaded from this (hard-to-find) webpage:
 
-The official Pulse client for Linux is buggy and clunky, and not easy to obtain. You can try getting it from
+https://vpn.childrens.harvard.edu/hc
 
-- Create an account on https://my.pulsesecure.net/
-- [Arch User Repository](https://aur.archlinux.org/packages/pulse-secure/) (might need [icu64](https://aur.archlinux.org/packages/icu64/))
-- [RPM from  l'Université de Nantes](https://wiki.univ-nantes.fr/_media/nomade:pulse_clients:ps-pulse-linux-9.1r5.0-b151-centos-rhel-64-bit-installer.rpm)
-- [DEB and RPM from Isreal Institute of Technology](https://cis.technion.ac.il/en/central-services/communication/off-campus-connection/ssl-vpn/install-pulse-client-linux/)
+For a privacy-respecting solution using split-tunneling, see the private repository here: https://github.com/FNNDSC/bch-vpn
 
-# OpenConnect
+# **[OBSOLETE]** OpenConnect
+
+OpenConnect _was_ a great solution, before HostChecker broke it around 2021.
 
 Openconnect is an open source CLI client available in your distro's repos.
 
