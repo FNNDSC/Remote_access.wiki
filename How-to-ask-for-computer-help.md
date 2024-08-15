@@ -12,7 +12,7 @@ When asking for computer help, please do the following:
 
 ***
 * **HELP US HELP YOU**
-* Please send all requests to `dev@babymri.org` and _NOT_ direct emails to  folks on the Advanced Computing Group team.
+* Please send all requests to `Newborn_FNNDSCdev-dl <Newborn_FNNDSCdev-dl@childrens.harvard.edu>` and _NOT_ direct emails to  folks on the Advanced Computing Group team.
 * Use text (please no screenshots unless *absolutely necessary*)
 * Use your words. Please describe as explicitly as possible what you did.
 * The following facts, ideally, would be great:
