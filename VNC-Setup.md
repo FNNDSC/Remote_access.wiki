@@ -21,6 +21,30 @@ chmod +x ~/.vnc/xstartup
 vncserver -localhost no
 ```
 
+# TL;DR #2
+Updated with tests on Ubuntu 24 (RP).
+
+Seems that `vncserver` had hard-to-debug issues when trying on an Ubuntu 24 machine. The `tighervnc-standalone-server` is still applicable, but start the server with:
+
+```bash
+tigervncserver -xstartup /usr/bin/gnome-session -SecurityTypes VncAuth,TLSVnc -geometry 1920x1200 -localhost no :2
+
+# [-xstartup]
+#   GNOME : /usr/bin/gnome-session
+#   GNOME Classic : /usr/bin/gnome-session-classic
+#   KDE : /usr/bin/startplasma-x11
+#   Cinnamon : /usr/bin/cinnamon-session
+#   MATE : /usr/bin/mate-session
+#   Xfce : /usr/bin/startxfce4
+#   LXDE : /usr/bin/startlxde
+#   LXQt : /usr/bin/startlxqt
+# [-geometry] : specify screen resolution
+# [-localhost] : [no] means vncserver listens all
+# [:1] : specify display number, [1] means vncserver listens 5901 port
+
+```
+
+
 # Setup
 
 ## Installation
