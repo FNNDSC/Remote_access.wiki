@@ -27,7 +27,9 @@ Updated with tests on Ubuntu 24 (RP).
 Seems that `vncserver` had hard-to-debug issues when trying on an Ubuntu 24 machine. The `tighervnc-standalone-server` is still applicable, but start the server with:
 
 ```bash
-tigervncserver -xstartup /usr/bin/gnome-session -SecurityTypes VncAuth,TLSVnc -geometry 1920x1200 -localhost no :2
+tigervncserver -xstartup /usr/bin/gnome-session \
+               -SecurityTypes VncAuth,TLSVnc \
+               -geometry 1920x1200 -localhost no :2
 
 # [-xstartup]
 #   GNOME : /usr/bin/gnome-session
