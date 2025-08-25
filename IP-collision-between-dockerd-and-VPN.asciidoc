@@ -38,6 +38,8 @@ Edit `/etc/docker/daemon.json`
 
 `default-address-pools` is for `docker-gwbridge` https://docs.docker.com/engine/swarm/swarm-mode/#configuring-default-address-pools
 
+WARNING: TODO: Change example to use recommendation by Research Computing, which is `10.249.0.0/16`. See https://chbwiki.tch.harvard.edu/display/RC/Data+center
+
 [source,json]
 ----
 {
